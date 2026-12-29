@@ -74,6 +74,7 @@ document.querySelectorAll('.carrossel').forEach((caixa) => {
     const foto = (i - COPIAS + n) % n;
     fotos.forEach((f, k) => f.classList.toggle('ativa', (k - COPIAS + n) % n === foto));
     conta.textContent = (foto + 1) + ' de ' + n;
+    caixa.style.setProperty('--meia', fotos[i].offsetWidth / 2 + 'px');
   };
   const alvo = (i) => fotos[i].offsetLeft + fotos[i].offsetWidth / 2 - trilho.clientWidth / 2;
   const soltar = () => { cancelAnimationFrame(quadro); quadro = 0; trilho.style.scrollSnapType = ''; };
@@ -103,10 +104,13 @@ document.querySelectorAll('.carrossel').forEach((caixa) => {
     };
     quadro = requestAnimationFrame(passo);
   };
-  const tocar = (sim) => { tocando = sim; pausa.textContent = sim ? 'Pausar' : 'Reproduzir'; };
+  const tocar = (sim) => { tocando = sim; caixa.classList.toggle('parado', !sim); pausa.setAttribute('aria-label', sim ? 'Pausar' : 'Reproduzir'); };
 
   caixa.querySelectorAll('.seta').forEach((b) => b.addEventListener('click', () => { tocar(false); ir(atual + Number(b.dataset.passo)); }));
-  pausa.addEventListener('click', () => tocar(!tocando));
+  pausa.addEventListener('click', () => {
+    tocar(!tocando);
+    if (tocando) { parado = false; ir(atual + 1); }
+  });
   pausa.hidden = calmo;
   // Arrastar com o dedo ou rolar de lado
   trilho.addEventListener('touchstart', () => { tocar(false); soltar(); clearTimeout(espera); }, { passive: true });
@@ -129,7 +133,7 @@ document.querySelectorAll('.carrossel').forEach((caixa) => {
   });
   caixa.addEventListener('mouseenter', () => { parado = true; });
   caixa.addEventListener('mouseleave', () => { parado = false; });
-  addEventListener('resize', () => { soltar(); trilho.scrollLeft = alvo(atual); });
+  addEventListener('resize', () => { soltar(); marcar(atual); trilho.scrollLeft = alvo(atual); });
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(([e]) => {
       visivel = e.isIntersecting;
