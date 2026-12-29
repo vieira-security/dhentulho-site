@@ -87,6 +87,8 @@ textarea{resize:vertical;display:block}
 .empresa figcaption{padding-inline:2px 20px}
 /* Colunas proporcionais a cada foto, para ficarem da mesma altura sem corte */
 .fotos{display:grid;grid-template-columns:minmax(0,1.778fr) minmax(0,1.41fr) minmax(0,1.41fr);gap:32px 24px;margin-top:40px}
+@media(min-width:701px){.linha-a{grid-template-columns:minmax(0,1.778fr) minmax(0,1.333fr) minmax(0,1.778fr)}}
+.fotos+.fotos{margin-top:32px}
 .foto{display:block;overflow:hidden;cursor:zoom-in;transition:opacity .2s ease}
 .foto img{width:100%}
 .foto:hover{opacity:.86}
