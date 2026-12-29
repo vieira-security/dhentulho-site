@@ -25,6 +25,7 @@
       <a href="#servicos">Caçambas</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#empresa">Empresa</a>
+      <a href="#duvidas">Dúvidas</a>
       <a href="#contato">Contato</a>
     </nav>
     <a class="topo-fone" href="tel:+551122412410">(11) 2241-2410</a>
@@ -36,88 +37,107 @@
   <div class="abre-texto">
     <h1>Locação de caçambas para a sua obra</h1>
     <p>Colocamos, retiramos e levamos o entulho para aterro credenciado. Zona Norte de São Paulo e Guarulhos.</p>
-    <div class="acoes">
-      <a class="botao" href="#pedido">Pedir uma caçamba</a>
-      <a class="botao claro" href="tel:+551122412410">Ligar agora</a>
-    </div>
+    <a class="botao claro" href="tel:+551122412410">Ligar para (11) 2241-2410</a>
   </div>
-  <img src="img/caminhao-vermelho-1600.webp" srcset="img/caminhao-vermelho-800.webp 800w, img/caminhao-vermelho-1600.webp 1600w" sizes="(max-width:900px) 100vw, 700px" width="1600" height="900" alt="Caminhão vermelho da D.H. Entulho transportando uma caçamba cheia" fetchpriority="high">
+  <img src="img/caminhao-vermelho-1600.webp" srcset="img/caminhao-vermelho-800.webp 800w, img/caminhao-vermelho-1600.webp 1600w" sizes="(max-width:900px) 100vw, 60vw" width="1600" height="900" alt="Caminhão vermelho da D.H. Entulho transportando uma caçamba cheia" fetchpriority="high">
 </section>
 
-<section class="faixa" aria-label="Dados da empresa">
-  <dl class="caixa dados">
-    <div><dt>Capacidade</dt><dd>4 m³ por caçamba</dd></div>
-    <div><dt>Experiência</dt><dd>Com caçambas desde 1999</dd></div>
-    <div><dt>Frota</dt><dd>Caminhões próprios</dd></div>
-    <div><dt>Cadastro na Prefeitura</dt><dd>CE-00441</dd></div>
-  </dl>
-</section>
+<div class="faixa">
+  <div class="caixa">
+    <form class="rapido" data-pedido aria-label="Pedido rápido">
+      <div><label for="r-bairro">Bairro e cidade da obra</label><input id="r-bairro" name="bairro" required></div>
+      <div><label for="r-quando">Para quando (opcional)</label><input id="r-quando" name="quando" type="date"></div>
+      <button class="botao" type="submit">Pedir no WhatsApp</button>
+      <p class="recado" aria-live="polite"></p>
+    </form>
+    <dl class="dados">
+      <div><dt>Capacidade</dt><dd>4 m³ por caçamba</dd></div>
+      <div><dt>Experiência</dt><dd>Com caçambas desde 1999</dd></div>
+      <div><dt>Frota</dt><dd>Caminhões próprios</dd></div>
+      <div><dt>Cadastro na Prefeitura</dt><dd>CE-00441</dd></div>
+    </dl>
+  </div>
+</div>
 
 <section class="secao" id="servicos">
   <div class="caixa">
-    <article class="servico">
+    <article class="servico surge">
       <img src="img/cacamba-1600.webp" srcset="img/cacamba-800.webp 800w, img/cacamba-1600.webp 1600w" sizes="(max-width:900px) 100vw, 700px" width="1600" height="899" loading="lazy" alt="Caçamba branca de 4 metros cúbicos no pátio da D.H. Entulho">
       <div>
-        <h2>Caçambas e remoção de entulho</h2>
-        <p>Caçambas estacionárias de 4 m³ para obras e reformas de qualquer porte. A carga pode ir até a borda, sem ultrapassar.</p>
-        <p>Atendemos construtoras, condomínios, empresas, indústrias, escolas e obras particulares.</p>
-        <a class="elo" href="#pedido">Pedir uma caçamba</a>
+        <h2>Caçambas de 4 m³ para obras e reformas</h2>
+        <p>Para obras de qualquer porte. A caçamba fica no local, você enche e nós cuidamos da retirada e do descarte.</p>
+        <h3>Quem atendemos</h3>
+        <ul class="publico"><li>Obras particulares</li><li>Construtoras</li><li>Condomínios</li><li>Empresas</li><li>Indústrias</li><li>Escolas</li></ul>
       </div>
     </article>
   </div>
 </section>
 
-<section class="secao suave" id="como-funciona">
+<section class="secao etapas" id="como-funciona">
   <div class="caixa">
     <h2>Como funciona</h2>
     <ol class="passos">
-      <li><svg viewBox="0 0 240 140" aria-hidden="true"><rect class="chapa" x="84" y="12" width="72" height="120" rx="9"/><path class="traco" d="M112 21h16"/><g><rect class="cheio" x="104" y="36" width="44" height="26" rx="6"/><path class="claro" d="M112 45h28M112 53h18"/></g><g><rect class="suave-f" x="92" y="72" width="44" height="24" rx="6"/><path class="traco" d="m106 84 5 5 10-10"/></g></svg><div><h3>Você pede</h3><p>Por WhatsApp ou telefone, com o endereço da obra.</p></div></li>
-      <li><svg viewBox="0 0 240 140" aria-hidden="true"><path class="chao" d="M20 120h200"/><g><path class="traco" d="M120-80V22M120 22 82 72M120 22l38 50"/><circle class="cheio" cx="120" cy="22" r="4"/><path class="chapa" d="M76 82h88l-18 36H94z"/><rect class="chapa" x="70" y="72" width="100" height="11" rx="1"/><text x="120" y="105" text-anchor="middle">D.H.</text></g></svg><div><h3>Nós colocamos</h3><p>A equipe posiciona a caçamba com segurança, usando EPI.</p></div></li>
-      <li><svg viewBox="0 0 240 140" aria-hidden="true"><path class="chao" d="M20 120h200"/><clipPath id="corpo"><path d="M76 82h88l-18 36H94z"/></clipPath><path class="chapa" d="M76 82h88l-18 36H94z"/><g clip-path="url(#corpo)"><rect class="nivel" x="70" y="83" width="100" height="40"/></g><rect class="chapa" x="70" y="72" width="100" height="11" rx="1"/><text class="t-claro" x="120" y="106" text-anchor="middle">D.H.</text></svg><div><h3>Você enche</h3><p>Até o limite da borda da caçamba.</p></div></li>
-      <li><svg viewBox="0 0 240 140" aria-hidden="true"><path class="chao" d="M10 122h220"/><g><path class="cheio" d="M56 62h86l-15 32H71z"/><rect class="chapa" x="50" y="52" width="98" height="11" rx="1"/><text class="t-claro" x="99" y="84" text-anchor="middle">D.H.</text><rect class="cheio" x="38" y="96" width="122" height="7"/><path class="chapa" d="M160 103V58h22l14 24v21z"/><path class="suave-f" d="M168 65h11l9 16h-20z"/><g transform="translate(64 110)"><g><circle class="cheio" r="11"/><path class="claro" d="M-5 0H5M0-5V5"/></g></g><g transform="translate(90 110)"><g><circle class="cheio" r="11"/><path class="claro" d="M-5 0H5M0-5V5"/></g></g><g transform="translate(176 110)"><g><circle class="cheio" r="11"/><path class="claro" d="M-5 0H5M0-5V5"/></g></g></g></svg><div><h3>Nós retiramos</h3><p>O entulho segue para aterro credenciado.</p></div></li>
+      <li><h3>Você pede</h3><p>Por WhatsApp ou telefone, com o endereço da obra.</p></li>
+      <li><h3>Nós colocamos</h3><p>A equipe posiciona a caçamba com segurança, usando EPI.</p></li>
+      <li><h3>Você enche</h3><p>Até o limite da borda da caçamba.</p></li>
+      <li><h3>Nós retiramos</h3><p>O entulho segue para aterro credenciado.</p></li>
     </ol>
   </div>
 </section>
 
-<section class="secao" id="pedido">
-  <div class="caixa pedido">
-    <div>
+<section class="secao suave" id="pedido">
+  <div class="caixa pedido surge">
+    <div class="pedido-texto">
       <h2>Peça a sua caçamba</h2>
-      <p class="guia">Preencha os dados e a mensagem abre pronta no seu WhatsApp. Você confere antes de enviar.</p>
-      <p class="guia">Prefere falar com alguém? Ligue para <a href="tel:+551122412410">(11) 2241-2410</a>.</p>
-      <p class="guia" id="recado" aria-live="polite"></p>
+      <p>Preencha os dados e a mensagem abre pronta no seu WhatsApp. Você confere antes de enviar.</p>
+      <img src="img/mao-celular.svg" width="1110" height="1090" loading="lazy" alt="">
     </div>
-    <form id="form-pedido">
-      <div><label for="nome">Seu nome</label><input id="nome" autocomplete="name" required></div>
-      <div><label for="bairro">Bairro e cidade da obra</label><input id="bairro" required></div>
+    <form class="completo" id="form-pedido" data-pedido>
+      <div><label for="nome">Seu nome</label><input id="nome" name="nome" autocomplete="name" required></div>
+      <div><label for="bairro">Bairro e cidade da obra</label><input id="bairro" name="bairro" required></div>
       <div><label for="tipo">Quem está contratando</label>
-        <select id="tipo"><option>Particular</option><option>Construtora</option><option>Condomínio</option><option>Empresa</option><option>Indústria</option><option>Escola</option></select></div>
-      <div><label for="quando">Para quando (opcional)</label><input id="quando" type="date"></div>
-      <div class="larga"><label for="obs">O que vai na caçamba (opcional)</label><textarea id="obs" rows="3"></textarea></div>
-      <button class="botao larga" type="submit">Abrir no WhatsApp</button>
+        <select id="tipo" name="tipo"><option>Particular</option><option>Construtora</option><option>Condomínio</option><option>Empresa</option><option>Indústria</option><option>Escola</option></select></div>
+      <div><label for="quando">Para quando (opcional)</label><input id="quando" name="quando" type="date"></div>
+      <div class="larga"><label for="obs">O que vai na caçamba (opcional)</label><textarea id="obs" name="obs" rows="5"></textarea></div>
+      <button class="botao larga" type="submit">Pedir no WhatsApp</button>
+      <p class="recado larga" id="recado" aria-live="polite"></p>
     </form>
   </div>
 </section>
 
-<section class="secao linha-topo" id="empresa">
-  <div class="caixa">
+<section class="secao" id="empresa">
+  <div class="empresa surge">
     <div class="empresa-texto">
       <h2>No ramo da construção desde 1994</h2>
-      <div>
-        <p>A D.H. começou em agosto de 1994 com madeiras para construção e entrou na remoção de entulho em novembro de 1999. Foi uma das pioneiras em caçambas estacionárias em São Paulo.</p>
-        <p>Trabalhamos com caminhões poliguindaste simples e duplo e com caçambas cadastradas em São Paulo e em Guarulhos.</p>
-      </div>
+      <p>A D.H. começou em agosto de 1994 com madeiras para construção e entrou na remoção de entulho em novembro de 1999. Foi uma das pioneiras em caçambas estacionárias em São Paulo.</p>
+      <p>Trabalhamos com caminhões poliguindaste simples e duplo e com caçambas cadastradas em São Paulo e em Guarulhos.</p>
     </div>
-    <div class="fotos">
-      <figure><img src="img/caminhao-branco-1600.webp" srcset="img/caminhao-branco-800.webp 800w, img/caminhao-branco-1600.webp 1600w" sizes="(max-width:700px) 100vw, 610px" width="1600" height="900" loading="lazy" alt="Caminhão branco carregado com caçambas empilhadas"><figcaption>Transporte de caçambas no poliguindaste duplo</figcaption></figure>
-      <figure><img src="img/caminhao-azul-1600.webp" srcset="img/caminhao-azul-800.webp 800w, img/caminhao-azul-1600.webp 1600w" sizes="(max-width:700px) 100vw, 610px" width="1600" height="900" loading="lazy" alt="Caminhão azul da D.H. Entulho no pátio"><figcaption>Poliguindaste simples no pátio</figcaption></figure>
-      <figure><img src="img/sao-paulo-1280.webp" width="1280" height="908" loading="lazy" alt="Caçamba branca com cadastro CE-00441 da Prefeitura de São Paulo"><figcaption>São Paulo, cadastro CE-00441</figcaption></figure>
-      <figure><img src="img/guarulhos-1280.webp" width="1280" height="908" loading="lazy" alt="Caçamba amarela com cadastro da Prefeitura de Guarulhos"><figcaption>Guarulhos, cadastro 040/2006</figcaption></figure>
+    <figure><a class="foto" href="img/caminhao-branco-1600.webp" aria-label="Ampliar foto: Transporte de caçambas no poliguindaste duplo"><img src="img/caminhao-branco-1600.webp" srcset="img/caminhao-branco-800.webp 800w, img/caminhao-branco-1600.webp 1600w" sizes="(max-width:900px) 100vw, 60vw" width="1600" height="900" loading="lazy" alt="Caminhão branco carregado com caçambas empilhadas"></a><figcaption>Transporte de caçambas no poliguindaste duplo</figcaption></figure>
+  </div>
+  <div class="caixa fotos surge">
+    <figure><a class="foto" href="img/caminhao-azul-1600.webp" aria-label="Ampliar foto: Poliguindaste simples no pátio"><img src="img/caminhao-azul-1600.webp" srcset="img/caminhao-azul-800.webp 800w, img/caminhao-azul-1600.webp 1600w" sizes="(max-width:700px) 100vw, 520px" width="1600" height="900" loading="lazy" alt="Caminhão azul da D.H. Entulho no pátio"></a><figcaption>Poliguindaste simples no pátio</figcaption></figure>
+    <figure><a class="foto" href="img/sao-paulo-1280.webp" aria-label="Ampliar foto: São Paulo, cadastro CE-00441"><img src="img/sao-paulo-1280.webp" width="1280" height="908" loading="lazy" alt="Caçamba branca com cadastro CE-00441 da Prefeitura de São Paulo"></a><figcaption>São Paulo, cadastro CE-00441</figcaption></figure>
+    <figure><a class="foto" href="img/guarulhos-1280.webp" aria-label="Ampliar foto: Guarulhos, cadastro 040/2006"><img src="img/guarulhos-1280.webp" width="1280" height="908" loading="lazy" alt="Caçamba amarela com cadastro da Prefeitura de Guarulhos"></a><figcaption>Guarulhos, cadastro 040/2006</figcaption></figure>
+  </div>
+</section>
+
+<section class="secao linha-topo" id="duvidas">
+  <div class="caixa duvidas surge">
+    <div>
+      <h2>Dúvidas frequentes</h2>
+      <p>Não achou a sua? Ligue para <a href="tel:+551122412410">(11) 2241-2410</a> ou <a href="https://wa.me/551122412410">mande uma mensagem</a>.</p>
+    </div>
+    <div>
+      <details open><summary>Vocês atendem o meu bairro?</summary><p>Atendemos a Zona Norte de São Paulo e Guarulhos. Informe o bairro no pedido para confirmar.</p></details>
+      <details><summary>Qual é o tamanho da caçamba?</summary><p>As caçambas têm 4 m³ e são do tipo estacionária: ficam paradas na obra até a retirada.</p></details>
+      <details><summary>Até onde posso encher?</summary><p>Até a borda, sem ultrapassar. Carga acima da borda está sujeita a multa.</p></details>
+      <details><summary>O que posso colocar na caçamba?</summary><p>Entulho de obras e reformas. Se tiver outro tipo de material, consulte antes de colocar.</p></details>
+      <details><summary>Para onde vai o entulho?</summary><p>Para aterros credenciados.</p></details>
     </div>
   </div>
 </section>
 
-<section class="secao" id="contato">
+<section class="secao linha-topo" id="contato">
   <div class="caixa contato">
     <div>
       <h2>Contato</h2>
@@ -136,12 +156,13 @@
 <footer>
   <div class="caixa rodape">
     <div><img src="img/logo-contorno.webp" width="520" height="267" loading="lazy" alt=""><p>D.H. Remoção de Entulhos. Locação de caçambas na Zona Norte de São Paulo e em Guarulhos.</p></div>
-    <nav aria-label="Rodapé"><h2>Navegue</h2><a href="#servicos">Caçambas</a><a href="#como-funciona">Como funciona</a><a href="#empresa">Empresa</a><a href="#pedido">Pedir uma caçamba</a></nav>
+    <nav aria-label="Rodapé"><h2>Navegue</h2><a href="#servicos">Caçambas</a><a href="#como-funciona">Como funciona</a><a href="#empresa">Empresa</a><a href="#duvidas">Dúvidas</a><a href="#pedido">Pedir uma caçamba</a></nav>
     <div><h2>Fale conosco</h2><a href="tel:+551122412410">(11) 2241-2410</a><a href="https://wa.me/551122412410">WhatsApp</a><a href="mailto:dh@dhentulho.com.br">dh@dhentulho.com.br</a></div>
     <div><h2>Endereço</h2><p>Rua Abílio Pedro Ramos, 835<br>Vila Nilo, São Paulo, SP<br>CEP 02279-000</p></div>
   </div>
 </footer>
 <div class="barra"><a class="botao" href="#pedido">Pedir caçamba</a><a class="botao claro" href="tel:+551122412410">Ligar</a></div>
+<dialog id="ampliada" aria-label="Foto ampliada"><button type="button" class="botao claro">Fechar</button><img alt=""></dialog>
 <script src="site.js"></script>
 </body>
 </html>
