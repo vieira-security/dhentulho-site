@@ -1,12 +1,3 @@
-// Leitura da caçamba: destaca na foto o item escolhido
-const mira = document.querySelector('.mira');
-const itens = document.querySelectorAll('.leitura-lista button');
-itens.forEach((b) => b.addEventListener('click', () => {
-  itens.forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
-  const { x, y, w, h } = b.dataset;
-  Object.assign(mira.style, { left: x + '%', top: y + '%', width: w + '%', height: h + '%' });
-}));
-
 // Pedido: monta a mensagem e abre o WhatsApp (nada é enviado ou guardado pelo site)
 const ZAP = '551122412410';
 const campo = (id) => document.getElementById(id).value.trim();
