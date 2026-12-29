@@ -127,6 +127,7 @@ dialog[open]{animation:abre .2s ease-out}
 .duvidas{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px}
 .duvidas>div>p{margin-top:16px;max-width:26rem}
 details{border-bottom:1px solid var(--linha)}
+details:last-child{border-bottom:0}
 summary{position:relative;list-style:none;cursor:pointer;padding:20px 48px 20px 0;color:var(--grafite);font-weight:600;font-size:1.1875rem;line-height:1.35}
 summary::-webkit-details-marker{display:none}
 summary:hover{color:var(--destaque)}
@@ -149,7 +150,8 @@ figcaption{margin-top:10px;font-size:.9375rem}
 .aval blockquote{margin:14px 0 16px;color:var(--grafite);font-size:1.1875rem;line-height:1.5}
 .aval li p{margin-top:auto;font-weight:600}
 
-.contato{padding:clamp(24px,3.5vw,48px);border:1px solid var(--linha);border-radius:20px;background:var(--suave)}
+.contato,.duvidas{padding:clamp(24px,3.5vw,48px);border:1px solid var(--linha);border-radius:20px;background:var(--suave)}
+#duvidas,#contato{padding-top:0;scroll-margin-top:32px}
 .contato dl{margin-top:28px;display:grid;gap:18px}
 .contato dd{color:var(--grafite);font-weight:500;font-size:1.125rem}
 .contato dd a{display:inline-block;padding-block:4px}
