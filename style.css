@@ -58,7 +58,15 @@ dl{margin:0}dd{margin:0}
 .passos li>div{padding:20px 22px 26px}
 .passos h3::before{content:counter(p) ". ";color:var(--destaque)}
 .passos p{margin-top:6px}
-.passos img{width:100%}
+.passos svg{display:block;width:100%;height:auto;border-bottom:1px solid var(--claro)}
+.passos svg text{font:700 15px var(--fonte);fill:var(--destaque)}
+.passos svg .t-claro{fill:var(--branco)}
+.chapa{fill:var(--branco);stroke:var(--destaque);stroke-width:2.5;stroke-linejoin:round}
+.cheio,.nivel{fill:var(--destaque)}
+.suave-f{fill:var(--claro)}
+.traco,.claro,.chao{fill:none;stroke:var(--destaque);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.claro{stroke:var(--branco)}
+.chao{stroke:var(--claro)}
 
 .pedido,.contato{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px}
 .guia{margin-top:16px;max-width:28rem}
