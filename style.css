@@ -6,7 +6,7 @@
   
 }
 *{box-sizing:border-box;margin:0}
-html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
 body{overflow-x:clip;background:var(--branco);color:var(--texto);font:400 1.0625rem/1.6 var(--fonte)}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-underline-offset:.2em}
@@ -21,10 +21,10 @@ h3{font-size:1.3125rem;line-height:1.3;letter-spacing:-.01em}
 .pular:focus{top:12px}
 
 .topo{position:sticky;top:-16px;z-index:5;background:var(--destaque)}
-.topo-linha{display:flex;align-items:center;gap:32px;min-height:88px;transition:transform .25s ease}
-.logo img{width:132px;transition:transform .25s ease;transform-origin:left center}
+.topo-linha{display:flex;align-items:center;gap:32px;min-height:80px;transition:transform .25s ease}
+.logo img{width:230px;transition:transform .25s ease;transform-origin:left center}
 .rolou .topo-linha{transform:translateY(8px)}
-.rolou .logo img{transform:scale(.8)}
+.rolou .logo img{transform:scale(.9)}
 .topo nav{display:flex;gap:40px;margin-inline-start:auto}
 .topo nav a{padding-block:10px;color:var(--branco);text-decoration:none;font-weight:500}
 .topo nav a{background:linear-gradient(var(--branco),var(--branco)) no-repeat 0 85%/0 2px;transition:background-size .2s ease}
@@ -150,7 +150,7 @@ iframe{width:100%;height:100%;min-height:420px;border:0;border-radius:var(--raio
 .barra .botao.claro{background:transparent;color:var(--branco)}
 footer{background:var(--destaque-escuro);color:var(--claro);padding-block:56px}
 .rodape{display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,3fr));gap:40px}
-.rodape img{width:150px;margin-bottom:16px}
+.rodape img{width:210px;margin-bottom:20px}
 .rodape p{max-width:19rem}
 .rodape h2{color:var(--branco);font-size:1.0625rem;letter-spacing:0;margin-bottom:8px}
 .rodape a{display:block;width:fit-content;padding-block:5px;text-decoration:none}
@@ -160,7 +160,7 @@ footer{background:var(--destaque-escuro);color:var(--claro);padding-block:56px}
   .topo{top:0}
   .topo nav{display:none}
   .topo-linha{justify-content:space-between;min-height:68px}
-  .logo img{width:104px}
+  .logo img{width:190px}
   .rolou .topo-linha,.rolou .logo img{transform:none}
   .abre,.servico,.pedido,.empresa,.duvidas,.contato{grid-template-columns:minmax(0,1fr)}
   .servico,.pedido,.duvidas,.contato,.empresa{gap:32px}
