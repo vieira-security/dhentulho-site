@@ -12,6 +12,3 @@ document.getElementById('form-pedido').addEventListener('submit', (e) => {
   const link = Object.assign(document.createElement('a'), { href: url, textContent: 'abra o pedido por aqui' });
   recado.replaceChildren('Se o WhatsApp não abriu, ', link, ' ou ligue para (11) 2241-2410.');
 });
-
-// Como funciona: esconde os cards até a vez deles (cenas.js faz a entrada)
-if (window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelector('.passos').classList.add('espera');

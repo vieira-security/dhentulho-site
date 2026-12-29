@@ -52,15 +52,13 @@ dl{margin:0}dd{margin:0}
 .servico .elo{margin-top:12px}
 .servico img,.fotos img{border-radius:var(--raio)}
 
-/* Como funciona: cada card entra na sua vez e a cena é desenhada em cenas.js */
-.passos{--sai:cubic-bezier(.23,1,.32,1);list-style:none;counter-reset:p;padding:0;margin-top:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.passos li{counter-increment:p;overflow:hidden;border-radius:10px;background:var(--branco);box-shadow:0 1px 2px rgb(22 50 61/.1),0 8px 24px rgb(22 50 61/.06);transition:opacity .6s var(--sai),transform .6s var(--sai),box-shadow .2s ease}
+/* Como funciona */
+.passos{list-style:none;counter-reset:p;padding:0;margin-top:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.passos li{counter-increment:p;overflow:hidden;border-radius:10px;background:var(--branco);box-shadow:0 1px 2px rgb(22 50 61/.1),0 8px 24px rgb(22 50 61/.06)}
 .passos li>div{padding:20px 22px 26px}
 .passos h3::before{content:counter(p) ". ";color:var(--destaque)}
 .passos p{margin-top:6px}
-.passos canvas{display:block;width:100%;height:auto;aspect-ratio:8/5;background:#dfebf0}
-.passos.espera li:not(.entrou){opacity:0;transform:translateY(28px)}
-@media(hover:hover) and (pointer:fine){.passos li.entrou:hover{transform:translateY(-4px);transition-duration:.6s,.25s,.25s;box-shadow:0 2px 4px rgb(22 50 61/.1),0 16px 32px rgb(22 50 61/.12)}}
+.passos img{width:100%}
 
 .pedido,.contato{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px}
 .guia{margin-top:16px;max-width:28rem}
